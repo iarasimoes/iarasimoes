@@ -178,17 +178,6 @@ Também tenho interesse em **liderar equipes de dados e IA**. Meu MBA em Complia
 
 ---
 
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=iarasimoes&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=ec4899&icon_color=a78bfa&count_private=true" alt="Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iarasimoes&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=ec4899" alt="Linguagens" />
-
-</div>
-
----
-
 ## 🤝 Vamos conversar?
 
 Estou aberta a oportunidades em **BI, analytics e engenharia de dados**, especialmente em projetos que envolvam **automação e IA aplicada**. Se você também trabalha com esses temas, **me chame no LinkedIn**.
