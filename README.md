@@ -68,6 +68,37 @@ flowchart LR
 
 <br/>
 
+### ⭐ [DocFlux](https://github.com/iarasimoes/docflux-mlops-pipeline) · projeto mais recente
+![Projeto final](https://img.shields.io/badge/PUC_Minas-projeto_final-ec4899?style=flat-square) ![Em grupo](https://img.shields.io/badge/👥-em_grupo-1e293b?style=flat-square) ![Didático](https://img.shields.io/badge/🎓-didático-6d28d9?style=flat-square)
+
+**Como fazer a triagem de documentos sem duplicar resultados e sem aprovar o que ainda está em dúvida?**
+Um pipeline que recebe PDFs, reconhece cópias pelo conteúdo, processa os documentos novos em camadas **Bronze, Silver e Gold** e classifica cada um com um modelo de machine learning. Casos duvidosos vão para **revisão humana**, e arquivos com erro de leitura vão para **quarentena**. O **Prefect** orquestra os fluxos, o **MLflow** versiona o modelo e um portal em **Streamlit** permite revisar e acompanhar tudo.
+
+```mermaid
+flowchart LR
+    A["📄 PDF"] --> B{"Conteúdo<br/>já visto?"}
+    B -- "sim" --> C["🔁 Conta como<br/>repetido"]
+    B -- "não" --> D["🥉 Bronze"]
+    D --> E["🥈 Silver"]
+    E -- "erro de leitura" --> F["🚫 Quarentena"]
+    E --> G{"Classificação<br/>atende aos critérios?"}
+    G -- "não" --> H["👩‍💻 Revisão<br/>humana"]
+    G -- "sim" --> I["🥇 Gold"]
+
+    style D fill:#78350f,stroke:#b45309,color:#fff
+    style E fill:#334155,stroke:#94a3b8,color:#fff
+    style I fill:#854d0e,stroke:#facc15,color:#fff
+    style G fill:#6d28d9,stroke:#ec4899,color:#fff
+```
+
+`Python` `Prefect` `MLflow` `scikit-learn` `Streamlit` `SQLite` `Docker Compose`
+
+🎬 [Vídeo de demonstração](https://youtu.be/tUSd4YP_IAs) · 📑 [Relatório acadêmico](https://github.com/iarasimoes/docflux-mlops-pipeline/blob/HEAD/DocFlux_Academico.pdf)
+
+<sub>Projeto final de Orquestração de Workflow, desenvolvido com Heraldo Daniel Rodrigues Moraes e Igor Yuri Joseph da Silva. Usa somente dados sintéticos.</sub>
+
+<br/>
+
 ### 🏗️ [Smart Retail Lakehouse](https://github.com/iarasimoes/smart-retail-lakehouse-azure)
 ![Em evolução](https://img.shields.io/badge/🚧-em_evolução-f59e0b?style=flat-square) ![Didático](https://img.shields.io/badge/🎓-didático-6d28d9?style=flat-square)
 
@@ -156,6 +187,8 @@ Desenvolvi um painel para acompanhar indicadores de risco corporativo e identifi
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Prefect](https://img.shields.io/badge/Prefect-024DFD?style=for-the-badge&logo=prefect&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 </div>
@@ -169,7 +202,7 @@ Nos laboratórios da pós, estou aprofundando:
 | Ferramenta | Para quê |
 |:---:|:---|
 | 🐳 **Docker e Kubernetes** | executar aplicações de forma reproduzível |
-| 🌀 **Apache Airflow** | orquestrar pipelines |
+| 🌀 **Apache Airflow e Prefect** | orquestrar pipelines |
 | 📈 **MLflow** | comparar experimentos e versionar modelos |
 
 Também tenho interesse em **liderar equipes de dados e IA**. Meu MBA em Compliance e Governança Corporativa influencia uma das perguntas que quero investigar nessa área:
