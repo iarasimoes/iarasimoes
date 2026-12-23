@@ -69,7 +69,7 @@ flowchart LR
 <br/>
 
 ### ⭐ [DocFlux](https://github.com/iarasimoes/docflux-mlops-pipeline) · projeto mais recente
-![Projeto final](https://img.shields.io/badge/PUC_Minas-projeto_final-ec4899?style=flat-square) ![Em grupo](https://img.shields.io/badge/👥-em_grupo-1e293b?style=flat-square) ![Didático](https://img.shields.io/badge/🎓-didático-6d28d9?style=flat-square)
+![Projeto Acadêmico](https://img.shields.io/badge/PUC_Minas-projeto_final-ec4899?style=flat-square) ![Didático](https://img.shields.io/badge/🎓-didático-6d28d9?style=flat-square)
 
 **Como fazer a triagem de documentos sem duplicar resultados e sem aprovar o que ainda está em dúvida?**
 Um pipeline que recebe PDFs, reconhece cópias pelo conteúdo, processa os documentos novos em camadas **Bronze, Silver e Gold** e classifica cada um com um modelo de machine learning. Casos duvidosos vão para **revisão humana**, e arquivos com erro de leitura vão para **quarentena**. O **Prefect** orquestra os fluxos, o **MLflow** versiona o modelo e um portal em **Streamlit** permite revisar e acompanhar tudo.
